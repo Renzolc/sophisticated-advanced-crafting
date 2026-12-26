@@ -32,7 +32,7 @@ config="sophisticated_advanced_crafting.mixins.json"
 [[dependencies.${mod_id}]]
     modId="sophisticatedcore"
     type="required"
-    versionRange="[1.5.1,)"
+    versionRange="[1.5.22,)"
     ordering="NONE"
     side="BOTH"
 
